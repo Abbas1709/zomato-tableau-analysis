@@ -76,5 +76,5 @@ Trims whitespace and removes exact duplicate rows. Column names and order are ke
 Tableau Public, Python (pandas)
 
 ## Author
-
-TODO — name · LinkedIn · Tableau Public profile link
+Abbas N
+www.linkedin.com/in/n-abbas-8aa9a1276
