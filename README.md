@@ -3,7 +3,6 @@
 An interactive Tableau dashboard exploring restaurant ratings, pricing, cuisine popularity and bestseller patterns across 826 restaurants in 13 Indian cities.
 
 ![Dashboard preview](image.png)
-<!-- TODO: export from Tableau (Dashboard > Export Image) and save as images/dashboard_preview.png -->
 
 ## Business questions
 
@@ -15,7 +14,7 @@ An interactive Tableau dashboard exploring restaurant ratings, pricing, cuisine 
 ## Dataset
 
 - 101,530 menu-item rows (after cleaning) across 826 restaurants, 13 cities and 48 cuisines
-- Source: **TODO — add where this was collected from, and when**
+- Source: [Zomato Restaurants Dataset for Metropolitan Areas](https://www.kaggle.com/datasets/narsingraogoud/zomato-restaurants-dataset-for-metropolitan-areas) by narsingraogoud, Kaggle. Originally scraped from Zomato, covering 13 major Indian metropolitan areas.
 - Full column list and known quirks: [`data/DATA_DICTIONARY.md`](data/DATA_DICTIONARY.md)
 
 ## Data cleaning
@@ -68,7 +67,7 @@ Trims whitespace and removes exact duplicate rows. Column names and order are ke
 │   ├── processed/      cleaned CSV
 │   └── DATA_DICTIONARY.md
 ├── scripts/clean_data.py
-└── images/      dashboard screenshot
+└── image.png    dashboard screenshot
 ```
 
 ## Tools
@@ -77,4 +76,4 @@ Tableau Public, Python (pandas)
 
 ## Author
 Abbas N
-www.linkedin.com/in/n-abbas-8aa9a1276
+[www.linkedin.com/in/n-abbas-8aa9a1276](https://www.linkedin.com/in/n-abbas-8aa9a1276)
