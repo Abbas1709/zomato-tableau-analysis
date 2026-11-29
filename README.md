@@ -2,7 +2,7 @@
 
 An interactive Tableau dashboard exploring restaurant ratings, pricing, cuisine popularity and bestseller patterns across 826 restaurants in 13 Indian cities.
 
-![Dashboard preview](image.png)
+![Dashboard preview](zomato-dashboard-project/image.png)
 <!-- TODO: export from Tableau (Dashboard > Export Image) and save as images/dashboard_preview.png -->
 
 ## Business questions
